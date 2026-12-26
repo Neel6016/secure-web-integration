@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSP Hardening Test</title>
+</head>
+<body>
+    <h1>Secure Laboratory - CSP Test</h1>
+    <p>Open Developer Tools (F12) -> Console to see the blocked scripts.</p>
+
+    <!-- Unauthorized inline script (Should be blocked by CSP) -->
+    <script>
+        alert("XSS Attack Executed!");
+    </script>
+
+    <!-- Unauthorized external script (Should be blocked by CSP) -->
+    <script src="https://example.com"></script>
+</body>
+</html>
+
